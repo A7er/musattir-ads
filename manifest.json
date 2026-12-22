@@ -1,4 +1,14 @@
 {
   "v": 1,
-  "ads": []
+  "ads": [
+    {
+      "id": "847db302b786725b",
+      "text": "تجربة",
+      "sha": "bd77b396d38f9ad0f582a2237d29089d127da980bf612eaadbfc437c8d887bb0",
+      "start": 1797886800000,
+      "end": 1798491600000,
+      "perDay": 5,
+      "sig": "MEQCIGTroB3nu2r62B2g1veIoC\/qzgF4omjZ+Z8b10Y3S\/lpAiA4jtsZTvo8XO\/J+WsGV17KsnAZAT0IQF9dep+jnDyLSg=="
+    }
+  ]
 }
