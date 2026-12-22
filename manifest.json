@@ -9,6 +9,15 @@
       "end": 1798059600000,
       "perDay": 2,
       "sig": "MEQCIDbd8h3pgC83Suj27yAxbMW\/k06R9Nk6lFtqCrb31DT4AiAehK45wDrsJTYQTzm2bofP483DZmkSPEku62aVLizPsg=="
+    },
+    {
+      "id": "9a4c41331328188b",
+      "text": "تجربة",
+      "sha": "34b1099e3b0b2adabcdf6f79cb776e4ce5575f44ca09f12e2ad4cc652f4522a3",
+      "start": 1797886800000,
+      "end": 1800478800000,
+      "perDay": 10,
+      "sig": "MEQCIAqbgmyUVZmbDYEWDIVhatDKkXoICT5lwkKz46tMphxSAiBltq90uAlk0qhe2knAlahtGYFTc52wNui0PJMqYKdB5A=="
     }
   ]
 }
