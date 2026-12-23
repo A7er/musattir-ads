@@ -1,14 +1,4 @@
 {
   "v": 1,
-  "ads": [
-    {
-      "id": "d510fa0fb77e7ff4",
-      "text": "https:\/\/x.com\/musattir_AR",
-      "sha": "bd77b396d38f9ad0f582a2237d29089d127da980bf612eaadbfc437c8d887bb0",
-      "start": 1797973200000,
-      "end": 1798578000000,
-      "perDay": 2,
-      "sig": "MEUCIAyuvKP071jWMezqMW7TdZp\/C1Cc3M\/QkTO0YEjowL+YAiEAyYzMCS4KmkV62rtv9aeuyASePBsctIN1uwr6XZmk9Lg="
-    }
-  ]
+  "ads": []
 }
