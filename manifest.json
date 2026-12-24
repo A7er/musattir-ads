@@ -1,4 +1,14 @@
 {
   "v": 1,
-  "ads": []
+  "ads": [
+    {
+      "id": "b6d09eab7d454c85",
+      "text": "Gg",
+      "sha": "7d02cf5b92e6e1a1ecc55feaa21bb405aeed5b8e7d950fc87bf2a5577f95c3e9",
+      "start": 1798059600000,
+      "end": 1798664400000,
+      "perDay": 2,
+      "sig": "MEYCIQCahcIDr\/6yt15kmZlWrbAEa8k3sbKjKOyYCwQz+EFDBQIhAKHRd7fwqa61UHG3SbCM9LTLPXHCFXuLj9LWBnPIyRcc"
+    }
+  ]
 }
